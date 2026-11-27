@@ -1,0 +1,1 @@
+const sidebar=document.getElementById('sidebar');const menuButton=document.getElementById('menuButton');if(menuButton){menuButton.addEventListener('click',()=>sidebar.classList.toggle('open'));}document.querySelectorAll('.sidebar a').forEach(link=>{link.addEventListener('click',()=>sidebar.classList.remove('open'));});
